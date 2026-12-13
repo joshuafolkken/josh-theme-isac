@@ -789,7 +789,7 @@ packages:
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
   '@joshuafolkken/kit@file:.kit/kit-isac-remove.tgz':
-    resolution: {integrity: sha512-Mhjrc58pE1V64HbX0dOikmqrdVpAk3/loeXLgOSXYrAgmvAUi24/xAC8Ji9D5q1GK91ryiIPtY674saGUv4ATA==, tarball: file:.kit/kit-isac-remove.tgz}
+    resolution: {integrity: sha512-SO2+RX6+IXoLFpuse1jePjBH802wd4A6aedfi1vr3QAnaDemlA6uF/9tnfRsvF5K8rWg0HMMmRdiJ3Bcv0UQ7g==, tarball: file:.kit/kit-isac-remove.tgz}
     version: 1.4010.0
     engines: {node: ^22.19.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
