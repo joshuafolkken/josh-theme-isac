@@ -1,0 +1,61 @@
+{
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit"
+	},
+	"[javascript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"files.associations": {
+		"**/tsconfig/*.json": "jsonc"
+	},
+	"files.watcherExclude": {
+		"**/node_modules/**": true,
+		"**/.git/objects/**": true,
+		"**/.git/subtree-cache/**": true,
+		"**/.git/josh/**": true,
+		"**/.josh/observations/**": true,
+		"**/.svelte-kit/**": true,
+		"coverage/**": true,
+		"build/**": true,
+		"dist/**": true
+	},
+	"search.exclude": {
+		"**/node_modules": true,
+		"**/.git/josh": true,
+		"**/.svelte-kit": true,
+		"coverage": true,
+		"build": true,
+		"dist": true
+	},
+	"[markdown]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[yaml]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"eslint.enable": true,
+	"eslint.useFlatConfig": true,
+	"eslint.validate": ["javascript", "typescript"],
+	"eslint.probe": ["javascript", "typescript"],
+	"eslint.workingDirectories": [
+		{
+			"mode": "auto"
+		}
+	],
+	"eslint.nodePath": "./node_modules",
+	"eslint.runtime": "node",
+	"errorLens.gutterIconsEnabled": true,
+	"claudeCode.initialPermissionMode": "bypassPermissions",
+	"claudeCode.allowDangerouslySkipPermissions": true,
+	"claudeCode.useCtrlEnterToSend": true,
+	"claudeCode.enableNewConversationShortcut": true,
+	"terminal.integrated.minimumContrastRatio": 1
+}

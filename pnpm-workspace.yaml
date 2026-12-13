@@ -1,0 +1,22 @@
+allowBuilds:
+  esbuild: true
+  '@tailwindcss/oxide': true
+  lefthook: true
+  sharp: true
+  unrs-resolver: true
+  workerd: true
+  '@joshuafolkken/kit': false # project postinstall handles lefthook install
+
+minimumReleaseAge: 4320
+engineStrict: true
+trustLockfile: true
+minimumReleaseAgeExclude:
+  - vite
+overrides:
+  svelte: ^5.55.7
+  # An indirect dep a within-range re-resolution could not lift past its parents' pins, floored at the
+  # smallest release clearing its OSV advisory (joshuafolkken/kit#2200; user-approved 2026-09-21 to
+  # override indirect packages). A caret so `josh latest`'s re-resolution keeps it current within the
+  # major without reintroducing the advisory. The devalue, postcss and nanoid floors were removed once
+  # their parents' ranges exceeded them (joshuafolkken/kit#3091).
+  vite: ^8.0.16 # OSV — vite 8.0.8 → 8.0.16

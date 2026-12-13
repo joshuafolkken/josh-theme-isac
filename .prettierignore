@@ -1,0 +1,31 @@
+# Claude Code — local runtime state stays out; the distributed parts are formatted like any source
+.claude/*
+!.claude/settings.json
+!.claude/skills/
+!.claude/agents/
+!.claude/.claude-plugin/
+# Prettier pads every Markdown table column, which grows the skills past their byte budgets (joshuafolkken/kit#3325)
+.claude/**/*.md
+.claude-theme/**/*.md
+# Generated one-row-per-command table, pinned by its generator's test; padding would multiply its size (#4162)
+docs/josh-command-catalog.md
+# Append-only ledgers josh writes line by line; Prettier reads a `__` in a recorded path as emphasis (#5808)
+.josh/observations/
+
+# Package Managers
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+bun.lock
+bun.lockb
+
+# Miscellaneous
+/static/
+/drizzle/
+
+cspell.config.yaml
+.pnpm-store/
+/project.inlang/
+**/paraglide/
+.fast-check/
+e2e/.auth/
