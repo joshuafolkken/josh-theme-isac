@@ -201,8 +201,8 @@ importers:
         specifier: ^4.7.1
         version: 4.7.1(prettier@3.10.2)(supports-color@10.2.2)
       '@joshuafolkken/kit':
-        specifier: file:.kit/kit-isac-remove.tgz
-        version: file:.kit/kit-isac-remove.tgz(0d6ca0d52300f3dc88b60496fe71dfb1)
+        specifier: ^1.4026.0
+        version: 1.4026.0(0d6ca0d52300f3dc88b60496fe71dfb1)
       '@playwright/test':
         specifier: ^1.65.2
         version: 1.65.2
@@ -788,9 +788,8 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@joshuafolkken/kit@file:.kit/kit-isac-remove.tgz':
-    resolution: {integrity: sha512-SO2+RX6+IXoLFpuse1jePjBH802wd4A6aedfi1vr3QAnaDemlA6uF/9tnfRsvF5K8rWg0HMMmRdiJ3Bcv0UQ7g==, tarball: file:.kit/kit-isac-remove.tgz}
-    version: 1.4010.0
+  '@joshuafolkken/kit@1.4026.0':
+    resolution: {integrity: sha512-99yuxJ1LohVHw2WA8JWRhx70VNEeLewzBY6KH785GY0gjJ2q2uawC9b+pl9OZMbv+A30rHfPCPx/8e/FOzJrcg==}
     engines: {node: ^22.19.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
@@ -3057,7 +3056,7 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@joshuafolkken/kit@file:.kit/kit-isac-remove.tgz(0d6ca0d52300f3dc88b60496fe71dfb1)':
+  '@joshuafolkken/kit@1.4026.0(0d6ca0d52300f3dc88b60496fe71dfb1)':
     dependencies:
       '@xterm/addon-fit': 0.11.0
       '@xterm/addon-webgl': 0.19.0

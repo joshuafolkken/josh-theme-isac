@@ -20,7 +20,7 @@
 		"prepack": "pnpm build",
 		"dev": "josh theme:build --watch",
 		"typecheck": "tsc --noEmit",
-		"test": "vitest run --exclude '.josh/**'",
+		"test": "vitest run --exclude '.josh/**' --exclude '.claude/**'",
 		"prepare": "(command -v lefthook >/dev/null 2>&1 && { lefthook install || echo 'lefthook install failed: git hooks are NOT installed. A set core.hooksPath is the usual cause. See https://github.com/joshuafolkken/kit/blob/main/docs/init.md#corehookspath-stops-lefthook-installing-anything' >&2; } || true) && (command -v tsx >/dev/null 2>&1 && tsx node_modules/@joshuafolkken/kit/scripts/gh/fix-gh-packages.ts || true)",
 		"josh": "josh"
 	},
@@ -28,7 +28,7 @@
 		"@eslint/compat": "^2.1.1",
 		"@eslint/js": "^10.0.1",
 		"@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-		"@joshuafolkken/kit": "file:.kit/kit-isac-remove.tgz",
+		"@joshuafolkken/kit": "^1.4026.0",
 		"@playwright/test": "^1.65.2",
 		"@stylistic/eslint-plugin": "^6.0.1",
 		"@types/node": "^26.6.11",
@@ -51,7 +51,7 @@
 		"vitest": "^5.1.2"
 	},
 	"peerDependencies": {
-		"@joshuafolkken/kit": ">=1.4010.0"
+		"@joshuafolkken/kit": "^1.4026.0"
 	},
 	"packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9",
 	"devEngines": {
