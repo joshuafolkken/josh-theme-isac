@@ -12,6 +12,7 @@ engineStrict: true
 trustLockfile: true
 minimumReleaseAgeExclude:
   - vite
+  - '@joshuafolkken/kit'
 overrides:
   svelte: ^5.55.7
   # An indirect dep a within-range re-resolution could not lift past its parents' pins, floored at the
