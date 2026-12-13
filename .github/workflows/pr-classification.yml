@@ -1,0 +1,46 @@
+# josh-managed-workflow: @joshuafolkken/kit
+# Overwritten on every sync of that package. Edit it there, not here.
+name: Release classification
+
+# The release-classification check, on its own because it is the one check that reads labels
+# (joshuafolkken/kit#2712). While it lived in CI, CI had to rerun on `labeled` / `unlabeled`; `josh pr`
+# labels a pull request the moment it opens, so every pull request started two CI runs on one commit,
+# and CI's per-ref concurrency cancelled one of them. GitHub judges a check name by its newest check
+# suite, and which of the two runs sat in the newer suite was a race — when it was the cancelled one,
+# the pull request stayed BLOCKED until someone reran it.
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+# Deliberately no `concurrency` block. Cancelling is exactly what left the blocking suite behind, and
+# nothing here needs it: every run reads the pull request's labels as they stand when it runs, not as
+# its event carried them, so whichever suite GitHub counts as newest holds a current verdict.
+
+jobs:
+  classification:
+    name: Release classification
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      packages: read
+      pull-requests: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: ./.github/actions/setup-node
+
+      # The shared pnpm preamble — version, store cache, the safe-chain installer pin and the install
+      # (joshuafolkken/kit#2765, joshuafolkken/kit#2982).
+      - name: Setup pnpm and install dependencies
+        uses: ./.github/actions/setup-pnpm
+
+      - name: Check release classification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: pnpm josh pr:classification
