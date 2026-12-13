@@ -52,3 +52,6 @@ e2e/.auth/chrome-profile/
 /.josh-handoff-*.json
 .josh/handoff-*.json
 .pnpm-store
+
+# agent worktrees
+.claude/worktrees/
