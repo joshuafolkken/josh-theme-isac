@@ -26,5 +26,4 @@ updates:
     cooldown:
       default-days: 3
       exclude:
-        - 'vite'
         - '@joshuafolkken/kit'
